@@ -1,0 +1,14 @@
+## Welcome to the Financial-Broker-Management wiki!
+
+1. When to annotate a method (like `call()`) with `@ResponseBody` and when not.
+This annotation returns a JSON response. When not present, the method `call()` tends to search for a webpage.
+
+2. Spring security auto configuration can be skipped by `@SpringBootApplication(exclude = SecurityAutoConfiguration.class)`.
+
+3. Spring JPA has implemented a few methods by itself, like `findAll()`, `findOne()`, `delete()` etc. They can be invoked once the repository is created by extending `JpaRepository` or `CrudRepository` or the like.  
+Sample code as below :  
+`public interface BrokerRepo extends JpaRepository<BrokerDetails, Long>{`  
+    `     public BrokerDetails findByBrokerId(String brokerId);`   
+`}`
+
+4. If the methods provided as above do not serve the purpose, derived/custom/user-defined methods can be created in an easy fashion. Refer [this](https://www.baeldung.com/spring-data-derived-queries) page at baeldung.

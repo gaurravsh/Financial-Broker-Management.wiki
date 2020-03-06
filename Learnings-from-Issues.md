@@ -14,3 +14,5 @@ Sample code as below :
 4. If the methods provided as above do not serve the purpose, derived/custom/user-defined methods can be created in an easy fashion. Refer [this](https://www.baeldung.com/spring-data-derived-queries) page at baeldung.
 
 5. `@SequenceGenerator` merely creates a sequence generator with specified name, but does not implement it. For implementation, it must be referred by the name given in previous step. [This](https://stackoverflow.com/a/2595194/1407752) answer gives more detail.
+
+6. `@Formula` is only for transient values and is read-only. It can only be used to read values from an entity based on a formula and can't be used to write the value of a column based on other columns. Refer [this](https://vladmihalcea.com/how-to-map-calculated-properties-with-jpa-and-hibernate-formula-annotation/).

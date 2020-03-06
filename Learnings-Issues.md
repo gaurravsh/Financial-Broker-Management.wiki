@@ -12,3 +12,5 @@ Sample code as below :
 `}`
 
 4. If the methods provided as above do not serve the purpose, derived/custom/user-defined methods can be created in an easy fashion. Refer [this](https://www.baeldung.com/spring-data-derived-queries) page at baeldung.
+
+5. `@SequenceGenerator` merely creates a sequence generator with specified name, but does not implement it. For implementation, it must be referred by the name given in previous step. [This](https://stackoverflow.com/a/2595194/1407752) answer gives more detail.

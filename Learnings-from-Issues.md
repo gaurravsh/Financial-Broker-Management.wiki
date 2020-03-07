@@ -1,5 +1,7 @@
 ## Welcome to the Financial-Broker-Management wiki!
 
+As I progressed towards building this project, I faced issues and learnt new things. They all are enlisted below.
+
 1. When to annotate a method (like `call()`) with `@ResponseBody` and when not.
 This annotation returns a JSON response. When not present, the method `call()` tends to search for a webpage.
 

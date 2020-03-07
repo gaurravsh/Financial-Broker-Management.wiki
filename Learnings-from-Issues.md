@@ -16,3 +16,5 @@ Sample code as below :
 5. `@SequenceGenerator` merely creates a sequence generator with specified name, but does not implement it. For implementation, it must be referred by the name given in previous step. [This](https://stackoverflow.com/a/2595194/1407752) answer gives more detail.
 
 6. `@Formula` is only for transient values and is read-only. It can only be used to read values from an entity based on a formula and can't be used to write the value of a column based on other columns. Refer [this](https://vladmihalcea.com/how-to-map-calculated-properties-with-jpa-and-hibernate-formula-annotation/).
+
+7. H2 db initialization is not trivial. It comes with its own configuration, as on [this](https://docs.spring.io/spring-boot/docs/2.1.6.RELEASE/reference/html/howto-database-initialization.html) page. Once you start overriding the auto-config, `@GeneratedValue` stops working because now Spring does not create the sequence generator automatically for you.

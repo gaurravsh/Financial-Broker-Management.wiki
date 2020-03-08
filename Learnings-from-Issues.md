@@ -24,3 +24,6 @@ Sample code as below :
 8. JSON response was sent to a jsp page and was then iterated through `<c:forEach>` loop to display it in form of a table.
 
 9. If a URI (like `/addUser`) has both `@GetMapping` and `@RequestMappping`, the `@GetMapping` would override the other one if a GET request is made. More than one `@GetMapping`, `@PostMapping` or such for same URI would throw error because of ambiguity.
+
+10. `UserDetails` and `BrokerDetails` have a *many-to-one* relationship (many *users* can have the same *broker*). This was implemented by `@ManyToOne`.  
+Now I want to delete a *broker* and all *users* added by him in a cascading manner. This was not allowed because `@ManyToOne` was having a unidirectional relationship from *UserDetails* to *BrokerDetails*. To achieve this, one has to do a similar mapping in *BrokerDetails* table too, to refer all the associated *UserDetails*. `@OneToMany` mapping helps in this case.

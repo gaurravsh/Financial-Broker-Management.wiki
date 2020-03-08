@@ -23,4 +23,4 @@ Sample code as below :
 
 8. JSON response was sent to a jsp page and was then iterated through `<c:forEach>` loop to display it in form of a table.
 
-9. If a URI (like `/addUser`) has both `@GetMapping` and `@RequestMappping`, the `@GetMapping` would override the other one if a GET request is made.
+9. If a URI (like `/addUser`) has both `@GetMapping` and `@RequestMappping`, the `@GetMapping` would override the other one if a GET request is made. More than one `@GetMapping`, `@PostMapping` or such for same URI would throw error because of ambiguity.

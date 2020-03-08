@@ -22,3 +22,5 @@ Sample code as below :
 7. H2 db initialization is not trivial. It comes with its own configuration, as on [this](https://docs.spring.io/spring-boot/docs/2.1.6.RELEASE/reference/html/howto-database-initialization.html) page. Once you start overriding the auto-config, `@GeneratedValue` stops working because now Spring does not create the sequence generator automatically for you.
 
 8. JSON response was sent to a jsp page and was then iterated through `<c:forEach>` loop to display it in form of a table.
+
+9. If a URI (like `/addUser`) has both `@GetMapping` and `@RequestMappping`, the `@GetMapping` would override the other one if a GET request is made.

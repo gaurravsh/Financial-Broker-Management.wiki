@@ -29,3 +29,6 @@ Sample code as below :
 Now I want to delete a *broker* and all *users* added by him in a cascading manner. This was not allowed because `@ManyToOne` was having a unidirectional relationship from *UserDetails* to *BrokerDetails*. To achieve this, one has to do a similar mapping in *BrokerDetails* table too, to refer all the associated *UserDetails*. `@OneToMany` mapping helps in this case.
 
 11. AWS : Security Groups are tricky. Learn and implement them with care. I was connecting to RDS (MySQL) using MySQL Workbench of my local machine, and then I learnt about it.
+
+12. Default schema can be provided by appending it at the end of Jdbc connection URL as 
+`spring.datasource.url=jdbc:mysql://database-mysql.rds.amazonaws.com:3306/fin-broker` for the schema *fin-broker*.

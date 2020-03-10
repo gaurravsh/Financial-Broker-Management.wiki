@@ -27,3 +27,5 @@ Sample code as below :
 
 10. `UserDetails` and `BrokerDetails` have a *many-to-one* relationship (many *users* can have the same *broker*). This was implemented by `@ManyToOne`.  
 Now I want to delete a *broker* and all *users* added by him in a cascading manner. This was not allowed because `@ManyToOne` was having a unidirectional relationship from *UserDetails* to *BrokerDetails*. To achieve this, one has to do a similar mapping in *BrokerDetails* table too, to refer all the associated *UserDetails*. `@OneToMany` mapping helps in this case.
+
+11. AWS : Security Groups are tricky. Learn and implement them with care. I was connecting to RDS (MySQL) using MySQL Workbench of my local machine, and then I learnt about it.

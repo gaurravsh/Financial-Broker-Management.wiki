@@ -32,3 +32,5 @@ Now I want to delete a *broker* and all *users* added by him in a cascading mann
 
 12. Default schema can be provided by appending it at the end of Jdbc connection URL as 
 `spring.datasource.url=jdbc:mysql://database-mysql.rds.amazonaws.com:3306/fin-broker` for the schema *fin-broker*.
+
+13. Learnt how loggers work with Spring. [Stackify](https://stackify.com/logging-logback/) has given good insight.

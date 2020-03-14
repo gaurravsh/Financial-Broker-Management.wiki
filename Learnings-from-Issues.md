@@ -35,4 +35,4 @@ Now I want to delete a *broker* and all *users* added by him in a cascading mann
 
 13. Learnt how loggers work with Spring. [Stackify](https://stackify.com/logging-logback/) has given good insight. `logback.xml` should have only one `root` element.
 
-14. Setting up *java8* on AWS. There was *java7* installed by default and there were configuration changes to install *java8*.
+14. Setting up *java8* on AWS EC2 instance. There was *java7* installed by default and there were configuration changes to install *java8*.
